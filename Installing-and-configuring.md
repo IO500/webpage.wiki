@@ -1,3 +1,10 @@
+E Installation
+git clone [this_repo] . # in the dir where the web server runs
+./install.sh
+# BOOM!  It's that easy!
+
+The rest of this documentation is deprecated but I'm a bit nervous to delete it.  :)
+
 # Installation
 
 1. Download [Composer](https://getcomposer.org/doc/00-intro.md) or update `composer self-update`.
