@@ -1,1 +1,1 @@
-Welcome to the io-500-webpage wiki!
+Welcome to the IO500 webpage wiki!
