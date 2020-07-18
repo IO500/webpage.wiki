@@ -3,6 +3,8 @@
 
 >./install.sh
 
+Then just edit host, username, password, and table in the config file specified by the install script.
+
 BOOM!  It's that easy!
 
 The rest of this documentation is deprecated but I'm a bit nervous to delete it.  :)
