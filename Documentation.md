@@ -1,4 +1,4 @@
-You can [CakePHP's documentation](https://book.cakephp.org/4/en/index.html) at:
+You can read [CakePHP's documentation](https://book.cakephp.org/4/en/index.html) at:
 
 ```
 https://book.cakephp.org/4/en/index.html
